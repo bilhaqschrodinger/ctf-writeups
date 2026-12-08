@@ -1,74 +1,48 @@
 <div align="center">
 
-# POROS CTF — Inkubasi Week 2
+# CTF Write-ups
 
-Write-up lima challenge: network forensics, incident investigation, dan OSINT.
+Catatan challenge capture-the-flag yang saya kerjakan: network forensics, digital forensics, OSINT, dan web exploitation.
 
-[![Event](https://img.shields.io/badge/event-POROS%20CTF%20Inkubasi%20Week%202-D4AF37?style=for-the-badge&labelColor=0D1117)](#daftar-challenge)
-[![Author](https://img.shields.io/badge/author-Bilhaq%20Zouvary%20Brahmantya%20Jatmiko-FFD700?style=for-the-badge&labelColor=0D1117)](https://github.com/bilhaqschrodinger)
+[![Events](https://img.shields.io/badge/events-2-D4AF37?style=for-the-badge&labelColor=0D1117)](#daftar-event)
+[![Challenges](https://img.shields.io/badge/challenges-20-FFD700?style=for-the-badge&labelColor=0D1117)](#daftar-event)
+[![Author](https://img.shields.io/badge/author-Bilhaq%20Schrodinger-F5C518?style=for-the-badge&labelColor=0D1117)](https://github.com/bilhaqschrodinger)
 
 </div>
 
 ---
 
-## Tentang
+## Daftar event
 
-Repositori ini berisi catatan penyelesaian challenge **POROS CTF Inkubasi Week 2**
-(Maret 2026). Fokusnya bukan sekadar flag, tetapi alur berpikir: bagaimana bukti
-dikumpulkan, divalidasi, lalu diubah menjadi jawaban.
-
-Semua langkah ditulis ulang dari laporan pribadi dan screenshot asli saat
-mengerjakan challenge.
-
-## Daftar challenge
-
-| # | Challenge | Kategori | Inti pengerjaan |
+| Event | Fokus | Challenge | Write-up |
 |---|---|---|---|
-| 1 | [amankan dlu le](writeups/01-http-pcap.md) | Network forensics | Ekstraksi objek HTTP dari file PCAP |
-| 2 | [PCAP Indah](writeups/02-pcap-login.md) | Network forensics | Credential hunting di HTTP stream |
-| 3 | [investigation](writeups/03-investigation.md) | Digital forensics | Analisis email, URL, dan malware |
-| 4 | [rating lapis kukus pahlawan](writeups/04-osint-geolocation.md) | OSINT | Geolokasi foto dan penelusuran petunjuk |
-| 5 | [Sakura School Simulator](writeups/05-osint-sakura.md) | OSINT | De-anonimisasi persona dan crypto tracing |
+| **POROS CTF — Inkubasi Week 2** | Network forensics, digital forensics, OSINT | 5 | [Buka](poros-incubation-week2/README.md) |
+| **Study Jam 2 — Cylab Academy** | Web exploitation | 15 | [Buka](studyjam2-cylab/README.md) |
 
-## Tools yang dipakai
+## Cara membaca
 
-| Tool | Kegunaan |
-|---|---|
-| Wireshark | Inspeksi PCAP, filter HTTP, follow stream |
-| `netcat` (WSL) | Menghubungi service challenge |
-| `exiftool` | Membaca metadata file |
-| `gpg` | Mengimpor public key dan membaca identitas |
-| CyberChef | Decode Base64 |
-| Etherscan | Menelusuri transaksi wallet |
-| Google Maps / Street View | Verifikasi lokasi |
-| GitHub search | Menemukan artefak publik persona |
+Setiap event punya README sendiri, lalu satu halaman per challenge. Screenshot asli
+dipakai supaya alurnya bisa diikuti, bukan cuma hasil akhirnya.
 
 ## Catatan redaksi
 
-- **Flag disensor.** Setiap flag yang muncul di screenshot ditutup, dan teks flag
-  tidak ditulis di halaman challenge.
-- Jawaban non-flag (nama malware, hash, alamat wallet, handle) tetap ditampilkan
-  karena merupakan bagian dari proses analisis.
-- Challenge 3 memuat lima pertanyaan yang berhasil dijawab dan didokumentasikan.
-  Pertanyaan lanjutan tidak diklaim selesai.
+Flag disensor di semua halaman. Tujuannya supaya write-up tetap aman dibaca
+sambil challenge-nya masih bisa dikerjakan orang lain. Yang ditampilkan adalah
+proses: request, payload, error, dan cara membacanya.
 
-## Struktur repositori
+## Struktur
 
-```
+```text
 ctf-writeups/
 ├── README.md
-├── writeups/
-│   ├── 01-http-pcap.md
-│   ├── 02-pcap-login.md
-│   ├── 03-investigation.md
-│   ├── 04-osint-geolocation.md
-│   └── 05-osint-sakura.md
-└── assets/
-    ├── 01-http-pcap/
-    ├── 02-pcap-login/
-    ├── 03-investigation/
-    ├── 04-osint-geolocation/
-    └── 05-osint-sakura/
+├── poros-incubation-week2/
+│   ├── README.md
+│   ├── writeups/
+│   └── assets/
+└── studyjam2-cylab/
+    ├── README.md
+    ├── writeups/
+    └── assets/
 ```
 
 ---
